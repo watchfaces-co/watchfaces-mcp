@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.watchfaces/watchfaces",
+  "description": "Read-only search of watchfaces.co Apple Watch faces, guides and install resources.",
+  "title": "watchfaces.co MCP Server",
+  "version": "1.1.0",
+  "websiteUrl": "https://watchfaces.co/mcp/",
+  "icons": [
+    {
+      "src": "https://watchfaces.co/web-app-icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://watchfaces.co/web-app-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://watchfaces.co/web-app-icon-1024.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://watchfaces.co/mcp"
+    }
+  ]
+}
