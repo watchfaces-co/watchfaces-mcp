@@ -5,6 +5,7 @@ look one up, list collections, find install and troubleshooting guides. No accou
 
 [![smoke](https://github.com/watchfaces-co/watchfaces-mcp/actions/workflows/smoke.yml/badge.svg)](https://github.com/watchfaces-co/watchfaces-mcp/actions/workflows/smoke.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-co.watchfaces%2Fwatchfaces-0A7AFF)](https://registry.modelcontextprotocol.io/v0/servers?search=co.watchfaces/watchfaces)
+[![MCP Badge](https://lobehub.com/badge/mcp/watchfaces-co-watchfaces-mcp)](https://lobehub.com/mcp/watchfaces-co-watchfaces-mcp)
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=watchfaces&config=eyJ1cmwiOiJodHRwczovL3dhdGNoZmFjZXMuY28vbWNwIn0%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522watchfaces%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fwatchfaces.co%252Fmcp%2522%257D)
 
