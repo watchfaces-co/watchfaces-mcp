@@ -14,7 +14,7 @@ look one up, list collections, find install and troubleshooting guides. No accou
 | Protocol versions | `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`, `2024-10-07` |
 | Auth | None. CORS: `Access-Control-Allow-Origin: *` |
 | Capabilities | `tools` (5). No resources, prompts or sampling |
-| MCP Registry | `co.watchfaces/watchfaces` · version `1.1.0` ([`server.json`](server.json)) |
+| MCP Registry | `co.watchfaces/watchfaces` · version `1.1.1` ([`server.json`](server.json)) |
 | Docs · server card · health | [watchfaces.co/mcp/](https://watchfaces.co/mcp/) · [`/.well-known/mcp/server-card.json`](https://watchfaces.co/.well-known/mcp/server-card.json) · [`/mcp/health`](https://watchfaces.co/mcp/health) |
 
 ## Connect

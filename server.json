@@ -3,7 +3,12 @@
   "name": "co.watchfaces/watchfaces",
   "description": "Read-only search of watchfaces.co Apple Watch faces, guides and install resources.",
   "title": "watchfaces.co MCP Server",
-  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/watchfaces-co/watchfaces-mcp",
+    "source": "github",
+    "id": "1479384194"
+  },
+  "version": "1.1.1",
   "websiteUrl": "https://watchfaces.co/mcp/",
   "icons": [
     {

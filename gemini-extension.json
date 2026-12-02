@@ -1,6 +1,6 @@
 {
   "name": "watchfaces",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Search the watchfaces.co Apple Watch face catalog, its collections and guides. Read-only remote MCP server, no API key.",
   "mcpServers": {
     "watchfaces": {
